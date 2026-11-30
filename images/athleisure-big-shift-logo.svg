@@ -1,0 +1,11 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Athleisure's Big Shift">
+  <rect width="200" height="200" fill="#faf9f6"/>
+  <rect width="200" height="7" fill="#c0392b"/>
+  <!-- one category, two directions: growth moving from the four shrinking brands (red) to the winners (blue) -->
+  <line x1="22" y1="166" x2="178" y2="166" stroke="#1a1a1a" stroke-width="2"/>
+  <polyline points="28,104 60,100 88,98" fill="none" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="88,98 120,76 150,58 176,40" fill="none" stroke="#2a78d6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="88,98 120,114 150,130 176,148" fill="none" stroke="#c0392b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="88" cy="98" r="5" fill="#1a1a1a"/>
+  <text x="24" y="191" font-family="Georgia, 'Times New Roman', serif" font-size="12" font-weight="700" fill="#6b6b6b" letter-spacing="1.2">ATHLEISURE &#183; 2026</text>
+</svg>

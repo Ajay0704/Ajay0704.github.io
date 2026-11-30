@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Athleisure&rsquo;s Big Shift &mdash; Case Study &mdash; Ajay Karthick</title>
+  <meta name="description" content="Why lululemon, Nike, Under Armour and Athleta are shrinking while On grows, from six quarters of filings and earnings calls, with one sized move for each brand." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--hairline);border:1px solid var(--hairline);margin-top:36px}
+    @media (min-width:1280px){.kpi-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+    @media (max-width:520px){.kpi-grid{grid-template-columns:minmax(0,1fr)}}
+    .kpi-cell{background:#fff;padding:28px 24px}
+    .kpi-cell .v{font-family:var(--serif);font-weight:900;font-size:2.2rem;line-height:1;white-space:nowrap}
+    .kpi-cell .v.red{color:var(--accent)}
+    .kpi-cell .k{margin-top:12px;font-weight:700;font-size:.98rem}
+    .kpi-cell .d{margin-top:6px;color:var(--muted);font-size:.88rem;line-height:1.55}
+    .btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .claimbox{border-left:4px solid var(--accent);background:var(--bg-paper);padding:26px 30px;margin-top:36px}
+    .claimbox .n{font-family:var(--serif);font-weight:900;font-size:2.4rem;color:var(--accent);line-height:1}
+    .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+    .cmp{width:100%;border-collapse:collapse;margin-top:28px;font-size:.95rem}
+    .cmp th,.cmp td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--hairline);vertical-align:top}
+    .cmp th{background:var(--bg-paper);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+    @media (max-width:767px){.cmp{font-size:.88rem}.cmp th,.cmp td{padding:10px 8px}}
+    .source-note{margin-top:24px;font-size:.86rem;color:var(--muted);line-height:1.6}
+    .steps{margin:28px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:18px}
+    .steps li{counter-increment:s;display:grid;grid-template-columns:42px minmax(0,1fr);gap:4px 14px;line-height:1.6}
+    .steps li::before{content:counter(s);grid-row:span 2;font-family:var(--serif);font-weight:900;font-size:1.7rem;color:var(--accent);line-height:1.1}
+    .steps li b{display:block}
+    .pill{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;white-space:nowrap}
+    .pill.ok{background:#e6f2ea;color:#1f6b45}.pill.weak{background:#fbf0dc;color:#8a5a0c}.pill.no{background:#eeece8;color:#5c5a55}.pill.tiny{background:#e8eef8;color:#2d548f}
+    .tree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}
+    .tree div{border:1px solid var(--hairline);background:#fff;padding:14px 16px}
+    .tree b{display:block;font-size:.95rem}.tree span{display:block;font-size:.85rem;color:var(--muted);line-height:1.5;margin-top:4px}
+    @media (max-width:767px){.tree{grid-template-columns:minmax(0,1fr)}}
+    .recs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+    @media (max-width:767px){.recs{grid-template-columns:minmax(0,1fr)}}
+    .rec{border:1px solid var(--hairline);background:#fff;padding:20px 22px;min-width:0}
+    .rec h3{font-family:var(--serif);font-weight:900;font-size:1.35rem;margin:0 0 10px}
+    .rec dl{display:grid;grid-template-columns:66px minmax(0,1fr);gap:8px 12px;margin:0}
+    .rec dt{font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+    .rec dd{margin:0;font-size:.95rem;line-height:1.55}
+  </style>
+
+</head>
+<body>
+  <div class="masthead-bar"></div>
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Ajay Karthick</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="experience.html">Experience</a></li><li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li><li><a href="education.html">Education</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="case-hero">
+    <div class="case-hero-inner">
+      <div class="case-hero-logo"><img class="case-logo-img" src="images/athleisure-big-shift-logo.svg" alt="Athleisure's Big Shift" /></div>
+      <div class="case-hero-meta">
+        <p class="page-eyebrow">Self-built &middot; Python &middot; Industry research</p>
+        <h1 class="page-title">Athleisure&rsquo;s Big Shift: Why Four Brands Are Shrinking, and What Wins</h1>
+        <p class="case-org">Self-Built &middot; Company filings, earnings calls and UK accounts &middot; Python</p>
+        <ul class="case-meta-list">
+          <li><span class="case-meta-label">Location</span><span class="case-meta-value">Seattle, WA</span></li>
+          <li><span class="case-meta-label">Duration</span><span class="case-meta-value">November 2026</span></li>
+          <li><span class="case-meta-label">Type</span><span class="case-meta-value">Self-Built Project</span></li>
+        </ul>
+        <div class="btn-row">
+          <a href="athleisure-report.html" class="btn btn-primary">Read the full report &rarr;</a>
+          <a href="#what-to-do" class="btn btn-secondary">See what each should do &darr;</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section case-section" id="why-i-built-this">
+    <div class="container case-container">
+      <h2 class="section-title reveal">Why I Built This</h2>
+      <div class="case-body reveal">
+        <p>In 2026 lululemon&rsquo;s stock fell 48% and Nike&rsquo;s 41%, while On kept growing. Headlines called it the end of athleisure. I wanted to test that against the companies&rsquo; own numbers.</p>
+        <p><strong>The goal had three parts:</strong></p>
+      </div>
+      <ol class="steps reveal">
+        <li><b>Find out if the category is shrinking or moving.</b> Compare clothing sales brand by brand on the same basis.</li>
+        <li><b>Find what went wrong.</b> Use what the companies themselves told investors, not opinion.</li>
+        <li><b>Say what each brand should do.</b> One move each, with proof, a sized prize and a number to track.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section case-section case-section-alt" id="the-question">
+    <div class="container case-container">
+      <h2 class="section-title reveal">The Question</h2>
+      <div class="case-body reveal">
+        <p><em>Is athleisure shrinking, or is growth moving between brands? And what should each brand do next?</em> I split it into six parts that don&rsquo;t overlap:</p>
+      </div>
+      <div class="tree reveal">
+        <div><b>Demand</b><span>Is the whole category shrinking, or only some brands?</span></div>
+        <div><b>Product</b><span>Newness, fit and tired best-sellers.</span></div>
+        <div><b>Price</b><span>How much came from discounts rather than full-price sales.</span></div>
+        <div><b>Channel</b><span>Own stores and websites vs selling through other stores.</span></div>
+        <div><b>Region</b><span>The Americas, China and the rest of the world.</span></div>
+        <div><b>Execution</b><span>Tariffs, inventory and leadership changes.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section case-section" id="what-i-did">
+    <div class="container case-container">
+      <h2 class="section-title reveal">What I Did</h2>
+      <ol class="steps reveal">
+        <li><b>Compared like with like.</b> Clothing lines only, because Nike&rsquo;s and On&rsquo;s total sales are mostly shoes.</li>
+        <li><b>Pulled six quarters of results.</b> lululemon, Nike, Under Armour, Athleta and On from SEC filings and earnings calls, plus Gymshark&rsquo;s UK accounts.</li>
+        <li><b>Checked every number.</b> Each figure was matched against a copy of its source document, and every percentage was recomputed.</li>
+        <li><b>Wrote it to be read.</b> Answer first, headings that state the finding, and about 1,600 words in the main story.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section case-section case-section-alt" id="what-i-found">
+    <div class="container case-container">
+      <h2 class="section-title reveal">What I Found</h2>
+      <div class="kpi-grid reveal">
+        <div class="kpi-cell"><div class="v">+39%</div><div class="k">On&rsquo;s clothing sales</div><div class="d">Latest quarter. Nike&rsquo;s clothing grew 2%. The category is still growing at some brands.</div></div>
+        <div class="kpi-cell"><div class="v red">&minus;14%</div><div class="k">Athleta&rsquo;s sales</div><div class="d">Latest quarter, with comparable sales down 15%: its eighth negative quarter in a row.</div></div>
+        <div class="kpi-cell"><div class="v red">&minus;$3.8B</div><div class="k">Nike Direct, two years</div><div class="d">Sales through Nike&rsquo;s own stores, site and app, FY24 to FY26. Digital fell from $12.1B to $8.6B.</div></div>
+        <div class="kpi-cell"><div class="v red">24 of 24</div><div class="k">Quarters negative</div><div class="d">Each shrinking brand&rsquo;s weakest number fell in every one of the last six quarters.</div></div>
+      </div>
+      <div class="case-body reveal" style="margin-top:40px">
+        <p><strong>The story in one line:</strong> people still buy athletic clothes, just from different brands. The four shrinking brands made the same mistakes: too many discounts, product that went stale, Nike&rsquo;s retreat from other stores, and constant leadership change.</p>
+        <p><strong>What the winners do:</strong> On cut shipments to stores rather than discount, and its margin hit a record. Gymshark stopped competing on price and moved to storytelling, and its growth improved.</p>
+        <p><strong>The surprise:</strong> the winners are slowing in the US too. On&rsquo;s Americas growth fell from 21.0% to 12.4% in a year, and Gymshark&rsquo;s North America sales grew 3.4%.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section case-section" id="what-to-do">
+    <div class="container case-container">
+      <h2 class="section-title reveal">What Each Company Should Do</h2>
+      <div class="case-body reveal"><p>My recommendations. Each prize is simple arithmetic, 1% of last full-year revenue, not a forecast. Every number is sourced in the <a href="athleisure-report.html">full report</a>.</p></div>
+      <div class="recs reveal"><article class="rec"><h3>lululemon</h3><dl><dt>Do</dt><dd>Win back the core US shopper with faster, looser-fit newness, and stop marking down.</dd><dt>Why</dt><dd>Americas comparable sales fell to &minus;12%, and leggings sales fell about 20%.</dd><dt>Proof</dt><dd>Inventory units are down 7%, so it can cut discounts without getting stuck with stock.</dd><dt>Prize</dt><dd>Each point of gross margin is worth about $111M a year (FY25 revenue: $11.1B).</dd><dt>Watch</dt><dd>Americas comparable sales, starting with the Dec 8 results.</dd><dt>Risk</dt><dd>Fewer markdowns can lower sales in the short term.</dd></dl></article><article class="rec"><h3>Nike</h3><dl><dt>Do</dt><dd>Keep rebuilding wholesale, run digital at full price even if it shrinks, and supply fewer classics.</dd><dt>Why</dt><dd>Nike Direct lost $3.8B in two years, and lower prices cut gross margin 1.8 points in FY25.</dd><dt>Proof</dt><dd>Wholesale grew 4% in FY26 in constant currency, led by North America at +14%.</dd><dt>Prize</dt><dd>Each point of gross margin is worth about $464M a year (FY26 revenue: $46.4B).</dd><dt>Watch</dt><dd>Discounting&rsquo;s effect on gross margin, still &minus;0.3 points last quarter.</dd><dt>Risk</dt><dd>Fewer classics means lower sales until new products scale up.</dd></dl></article><article class="rec"><h3>Under Armour</h3><dl><dt>Do</dt><dd>Finish cutting the range by about half, and stop discounting on its own site and in its stores.</dd><dt>Why</dt><dd>Revenue fell in all of the last six quarters, and price cut gross margin again last quarter.</dd><dt>Proof</dt><dd>In FY25, less discounting added 0.8 points to gross margin.</dd><dt>Prize</dt><dd>Each point of gross margin is worth about $50M a year (FY26 revenue: $5.0B), a third of its FY27 profit outlook of $140&ndash;160M.</dd><dt>Watch</dt><dd>Price&rsquo;s effect on gross margin turning positive.</dd><dt>Risk</dt><dd>Fewer products and fewer discounts will shrink sales before they grow.</dd></dl></article><article class="rec"><h3>Athleta</h3><dl><dt>Do</dt><dd>Choose the core customer, narrow the range, stop discounting to clear stock, and give the new CEO time.</dd><dt>Why</dt><dd>Gap says new-customer gains have not kept pace with losses in its core customer base.</dd><dt>Proof</dt><dd>Gymshark&rsquo;s growth improved after it swapped price competition for storytelling.</dd><dt>Prize</dt><dd>Each point of comparable sales is worth about $12M a year (FY25 sales: $1.2B).</dd><dt>Watch</dt><dd>Comparable sales, now &minus;15%.</dd><dt>Risk</dt><dd>Gap is running a comprehensive review of Athleta, which could lead to bigger changes.</dd></dl></article></div>
+    </div>
+  </section>
+
+  <section class="section case-section case-section-alt case-section-tight-bottom">
+    <div class="container case-container"><h2 class="section-title reveal">Tools</h2><div class="case-tools reveal"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Playwright</span><span class="tag">HTML / CSS</span><span class="tag">SEC EDGAR</span><span class="tag">UK Companies House</span><span class="tag">Yahoo Finance data</span></div></div>
+  </section>
+  <section class="section case-section case-section-alt case-section-tight-top">
+    <div class="container case-container"><h2 class="section-title reveal">Skills</h2><div class="case-tools reveal"><span class="tag">Issue Trees</span><span class="tag">Financial Statement Analysis</span><span class="tag">Like-for-Like Comparison</span><span class="tag">Data Validation</span><span class="tag">Strategy Recommendations</span><span class="tag">Data Storytelling</span><span class="tag">Plain-Language Writing</span></div></div>
+  </section>
+  <nav class="case-back-nav"><div class="container case-container"><a href="projects.html" class="case-back-link">&larr; Back to Projects</a></div></nav>
+  <footer class="footer"><div class="container"><p>&copy; 2026 Ajay Karthick &mdash; Seattle, WA</p><a href="index.html" class="footer-top">Back to home &rarr;</a></div></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
